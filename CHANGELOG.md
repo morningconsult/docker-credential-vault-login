@@ -2,6 +2,12 @@
 ## [Unreleased]
 
 
+<a name="v0.3.105"></a>
+## [v0.3.105] - 2026-12-10
+### Chore
+- Bump version and update changelog
+
+
 <a name="v0.3.104"></a>
 ## [v0.3.104] - 2026-11-16
 ### Chore
@@ -960,7 +966,8 @@
 - Merge branch 'ad-gitlab-ci' into 'master'
 
 
-[Unreleased]: https://gitlab.morningconsult.com/mci/docker-credential-vault-login/compare/v0.3.104...HEAD
+[Unreleased]: https://gitlab.morningconsult.com/mci/docker-credential-vault-login/compare/v0.3.105...HEAD
+[v0.3.105]: https://gitlab.morningconsult.com/mci/docker-credential-vault-login/compare/v0.3.104...v0.3.105
 [v0.3.104]: https://gitlab.morningconsult.com/mci/docker-credential-vault-login/compare/v0.3.103...v0.3.104
 [v0.3.103]: https://gitlab.morningconsult.com/mci/docker-credential-vault-login/compare/v0.3.102...v0.3.103
 [v0.3.102]: https://gitlab.morningconsult.com/mci/docker-credential-vault-login/compare/v0.3.101...v0.3.102
